@@ -1,0 +1,16 @@
+export const darkTheme = {
+    background: '#000000',
+    cardBackground: '#1C1C1E',
+    buttonBackground: '#333333',
+    buttonText: '#FFFFFF',
+    operatorBackground: '#FF9F0A',
+    operatorText: '#FFFFFF',
+    secondaryBackground: '#A5A5A5',
+    secondaryText: '#000000',
+    equalsBackground: '#FF9F0A',
+    equalsText: '#FFFFFF',
+    textPrimary: '#FFFFFF',
+    textSecondary: '#8E8E93',
+    accent: '#FF9F0A',
+    error: '#FF453A',
+};
